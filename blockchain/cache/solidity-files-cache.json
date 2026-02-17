@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\senth\\blockchain-ai-fraud-detection\\blockchain\\contracts\\TransactionLogger.sol": {
+      "lastModificationDate": 1770182862363,
+      "contentHash": "9d83d4f26b8e238b3b7cd34247ec5d5a",
+      "sourceName": "contracts/TransactionLogger.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "TransactionLogger"
+      ]
+    }
+  }
+}

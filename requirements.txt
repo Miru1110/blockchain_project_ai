@@ -1,0 +1,9 @@
+web3
+pymongo
+pandas
+numpy
+scikit-learn
+networkx
+fastapi
+uvicorn
+python-dotenv
